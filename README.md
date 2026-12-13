@@ -344,5 +344,21 @@ This project demonstrates practical experience in:
 - Machine learning model integration.
 
 ---
+## Author
+
+**James Afful**
+
+Full-Stack Developer | DevOps & Cloud Engineer | AI Automation Engineer | Data Scientist & Analytics | Economist & Financial Analyst
+
+- **GitHub:** [jamesafful25](https://github.com/jamesafful25)
+- **Portfolio:** [jamesafful25.github.io/james-afful-portfolio](https://jamesafful25.github.io/james-afful-portfolio/)
+- **Email:** james.afful47@gmail.com
+
+---
+
+## License
+
+This project is available for learning, demonstration and portfolio purposes. Add a formal license file if you intend to grant specific reuse or distribution permissions.
+
 
 **CrediScope – Intelligent Credit Risk Assessment and Loan Default Prediction.**
