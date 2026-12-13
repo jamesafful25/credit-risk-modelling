@@ -1,0 +1,43 @@
+/* Global reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Application-wide styling */
+
+:root {
+    font-family: 'Inter', Arial, sans-serif;
+    color: #20252B;
+    background-color: #F5F1E8;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+
+
+/* Body */
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    background-color: #F5F1E8;
+}
+
+
+/* Root application container */
+
+#root {
+    min-height: 100vh;
+}
+
+
+/* Buttons */
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}

@@ -1,0 +1,30 @@
+# ENVIRONMENT VARIABLES AND SECRETS
+.env
+.env.*
+!.env.example
+
+# PYTHON VIRTUAL ENVIRONMENTS
+.venv/
+venv/
+env/
+
+# PYTHON CACHE
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# LOG FILES
+*.log
+
+# NODE AND REACT
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# EDITOR AND SYSTEM FILES
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
